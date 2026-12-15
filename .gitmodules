@@ -1,4 +1,4 @@
 [submodule "flash-attention"]
 	path = flash-attention
-	url = https://github.com/sankeerth95/flashattention_fork.git
+	url = https://github.com/sankeerth95/flash-attention-fgattn.git
 	branch = main

@@ -5,7 +5,7 @@ The end-to-end video generation code lives in [FG-Attn](https://github.com/sanke
 
 | path | contents |
 |---|---|
-| `flash-attention/` | submodule: FlashAttention 3 (`hopper/`) with sliced attention, [a fork](https://github.com/sankeerth95/flashattention_fork) of [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) |
+| `flash-attention/` | submodule: FlashAttention 3 (`hopper/`) with sliced attention, [flash-attention-fgattn](https://github.com/sankeerth95/flash-attention-fgattn), based on [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) |
 | `microbenchmarks/` | FG-Attn Python wrappers, correctness tests and the kernel benchmarks |
 | `microbenchmarks/reference/` | outputs behind the paper's microbenchmark figures |
 | `microbenchmarks/reproduced/` | reruns of the latency-bar benchmark from this repo |
