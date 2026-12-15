@@ -1,0 +1,27 @@
+[project]
+name = "fgattn-kernels"
+version = "0.1.0"
+description = "FG-Attn: sliced/fine-grained block-sparse attention on FA3 + microbenchmarks"
+requires-python = ">=3.13,<3.14"
+# Versions pinned to the environment that produced the paper microbenchmarks.
+# FA3 (flash-attention/hopper) is built separately with --no-build-isolation; see scripts/build_fa3.sh.
+dependencies = [
+    "torch==2.10.0",
+    "triton==3.6.0",
+    "xformers==0.0.35",
+    "flashinfer-python==0.2.10",
+    "numpy==2.4.2",
+    "matplotlib==3.10.8",
+    "einops==0.8.2",
+    "ninja==1.13.0",
+    "nvidia-cudnn-frontend==1.21.0",
+    "packaging",
+    "setuptools",
+    "wheel",
+    # xordist/ analysis scripts
+    "pandas==3.0.2",
+    "openpyxl==3.1.5",
+]
+
+[tool.uv]
+package = false

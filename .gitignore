@@ -1,0 +1,10 @@
+# environment and build caches
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+
+# machine-specific setup (see site.env.example) and run outputs
+local/
+logs/
+results/

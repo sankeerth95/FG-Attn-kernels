@@ -1,0 +1,254 @@
+{
+  "config": {
+    "batch": 1,
+    "heads": 12,
+    "seqlen_q": 32768,
+    "seqlen_k": 32768,
+    "head_dim": 128,
+    "q_block": 128,
+    "k_block": 64,
+    "dtype": "bf16",
+    "densities": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "skews": [
+      0.0,
+      0.2,
+      0.4,
+      0.6
+    ],
+    "warmup": 20,
+    "rep": 150,
+    "seed": 0
+  },
+  "baseline": {
+    "name": "xFormers dense",
+    "tflops": 703.1992862814973
+  },
+  "series": [
+    {
+      "skew": 0.0,
+      "density": 0.1,
+      "effective_density": 0.099609375,
+      "fg_attn_tflops": 561.9755872838199,
+      "fg_attn_scheduler_tflops": 549.0781706246221,
+      "fg_attn_sorted_tflops": 550.6033647846277,
+      "fg_attn_sorted_scheduler_tflops": 547.6960832237228,
+      "flashinfer_tflops": 464.7967480540588,
+      "flashinfer_sorted_tflops": 464.1061108138011
+    },
+    {
+      "skew": 0.0,
+      "density": 0.2,
+      "effective_density": 0.19921875,
+      "fg_attn_tflops": 584.0190683353939,
+      "fg_attn_scheduler_tflops": 577.4261380432246,
+      "fg_attn_sorted_tflops": 521.30534626233,
+      "fg_attn_sorted_scheduler_tflops": 564.3529312350493,
+      "flashinfer_tflops": 500.5492456522867,
+      "flashinfer_sorted_tflops": 505.14888409164155
+    },
+    {
+      "skew": 0.0,
+      "density": 0.3,
+      "effective_density": 0.30078125,
+      "fg_attn_tflops": 596.9261158781987,
+      "fg_attn_scheduler_tflops": 567.7070597624956,
+      "fg_attn_sorted_tflops": 533.3355431966596,
+      "fg_attn_sorted_scheduler_tflops": 574.173711771116,
+      "flashinfer_tflops": 513.106003196876,
+      "flashinfer_sorted_tflops": 519.6143615154648
+    },
+    {
+      "skew": 0.0,
+      "density": 0.4,
+      "effective_density": 0.400390625,
+      "fg_attn_tflops": 576.84864530567,
+      "fg_attn_scheduler_tflops": 543.2342596871728,
+      "fg_attn_sorted_tflops": 568.8515589699971,
+      "fg_attn_sorted_scheduler_tflops": 584.1129472382584,
+      "flashinfer_tflops": 520.6566820576234,
+      "flashinfer_sorted_tflops": 514.2640079359879
+    },
+    {
+      "skew": 0.0,
+      "density": 0.5,
+      "effective_density": 0.5,
+      "fg_attn_tflops": 593.8348725523938,
+      "fg_attn_scheduler_tflops": 589.5987112354161,
+      "fg_attn_sorted_tflops": 537.399793774131,
+      "fg_attn_sorted_scheduler_tflops": 584.9347567179063,
+      "flashinfer_tflops": 519.5380428786322,
+      "flashinfer_sorted_tflops": 519.1476778616995
+    },
+    {
+      "skew": 0.2,
+      "density": 0.1,
+      "effective_density": 0.0999908447265625,
+      "fg_attn_tflops": 521.0405801647421,
+      "fg_attn_scheduler_tflops": 507.1762409416475,
+      "fg_attn_sorted_tflops": 533.3104005479996,
+      "fg_attn_sorted_scheduler_tflops": 539.5877578769963,
+      "flashinfer_tflops": 409.5883883325699,
+      "flashinfer_sorted_tflops": 407.2261941998646
+    },
+    {
+      "skew": 0.2,
+      "density": 0.2,
+      "effective_density": 0.20000457763671875,
+      "fg_attn_tflops": 529.4525814624583,
+      "fg_attn_scheduler_tflops": 538.1687290356408,
+      "fg_attn_sorted_tflops": 553.1140033036307,
+      "fg_attn_sorted_scheduler_tflops": 554.0010737629779,
+      "flashinfer_tflops": 442.48036917694486,
+      "flashinfer_sorted_tflops": 456.265959309509
+    },
+    {
+      "skew": 0.2,
+      "density": 0.3,
+      "effective_density": 0.3000030517578125,
+      "fg_attn_tflops": 549.8132115379768,
+      "fg_attn_scheduler_tflops": 560.9246789637423,
+      "fg_attn_sorted_tflops": 566.2613628898905,
+      "fg_attn_sorted_scheduler_tflops": 560.4056715054817,
+      "flashinfer_tflops": 469.9239990696323,
+      "flashinfer_sorted_tflops": 470.3598845310975
+    },
+    {
+      "skew": 0.2,
+      "density": 0.4,
+      "effective_density": 0.399993896484375,
+      "fg_attn_tflops": 553.6908094236269,
+      "fg_attn_scheduler_tflops": 574.1625428792684,
+      "fg_attn_sorted_tflops": 569.4811131877078,
+      "fg_attn_sorted_scheduler_tflops": 560.1218483972618,
+      "flashinfer_tflops": 484.0039105736966,
+      "flashinfer_sorted_tflops": 492.8354855823411
+    },
+    {
+      "skew": 0.2,
+      "density": 0.5,
+      "effective_density": 0.5,
+      "fg_attn_tflops": 564.1357090193619,
+      "fg_attn_scheduler_tflops": 569.442555034244,
+      "fg_attn_sorted_tflops": 566.3719313324693,
+      "fg_attn_sorted_scheduler_tflops": 559.3153015602708,
+      "flashinfer_tflops": 494.5135209931524,
+      "flashinfer_sorted_tflops": 509.9943491947913
+    },
+    {
+      "skew": 0.4,
+      "density": 0.1,
+      "effective_density": 0.100006103515625,
+      "fg_attn_tflops": 519.3726789616428,
+      "fg_attn_scheduler_tflops": 508.1969557000332,
+      "fg_attn_sorted_tflops": 512.2703774953831,
+      "fg_attn_sorted_scheduler_tflops": 516.5913597432497,
+      "flashinfer_tflops": 403.70236155080954,
+      "flashinfer_sorted_tflops": 407.06564096807864
+    },
+    {
+      "skew": 0.4,
+      "density": 0.2,
+      "effective_density": 0.1999969482421875,
+      "fg_attn_tflops": 523.0745245267664,
+      "fg_attn_scheduler_tflops": 547.3623086559224,
+      "fg_attn_sorted_tflops": 531.2433925267178,
+      "fg_attn_sorted_scheduler_tflops": 540.4019498345283,
+      "flashinfer_tflops": 463.68896656789184,
+      "flashinfer_sorted_tflops": 462.1630831533195
+    },
+    {
+      "skew": 0.4,
+      "density": 0.3,
+      "effective_density": 0.30001068115234375,
+      "fg_attn_tflops": 522.8105187002008,
+      "fg_attn_scheduler_tflops": 546.6102212080427,
+      "fg_attn_sorted_tflops": 547.2790820592926,
+      "fg_attn_sorted_scheduler_tflops": 548.2145582134599,
+      "flashinfer_tflops": 474.6072165208676,
+      "flashinfer_sorted_tflops": 481.5405664587036
+    },
+    {
+      "skew": 0.4,
+      "density": 0.4,
+      "effective_density": 0.4000091552734375,
+      "fg_attn_tflops": 536.8440549305597,
+      "fg_attn_scheduler_tflops": 554.3926526362606,
+      "fg_attn_sorted_tflops": 544.6718453168722,
+      "fg_attn_sorted_scheduler_tflops": 545.9511089905259,
+      "flashinfer_tflops": 493.24793438004946,
+      "flashinfer_sorted_tflops": 499.5070447964624
+    },
+    {
+      "skew": 0.4,
+      "density": 0.5,
+      "effective_density": 0.5,
+      "fg_attn_tflops": 535.8587358853877,
+      "fg_attn_scheduler_tflops": 546.725254158292,
+      "fg_attn_sorted_tflops": 544.7414059656512,
+      "fg_attn_sorted_scheduler_tflops": 546.6188299057877,
+      "flashinfer_tflops": 505.0266711011576,
+      "flashinfer_sorted_tflops": 504.2264126827127
+    },
+    {
+      "skew": 0.6,
+      "density": 0.1,
+      "effective_density": 0.09999847412109375,
+      "fg_attn_tflops": 488.38430690814056,
+      "fg_attn_scheduler_tflops": 502.72069844387994,
+      "fg_attn_sorted_tflops": 508.12113095444363,
+      "fg_attn_sorted_scheduler_tflops": 507.3594808012637,
+      "flashinfer_tflops": 402.7132133349036,
+      "flashinfer_sorted_tflops": 410.13978645670136
+    },
+    {
+      "skew": 0.6,
+      "density": 0.2,
+      "effective_density": 0.19998931884765625,
+      "fg_attn_tflops": 483.2916073898067,
+      "fg_attn_scheduler_tflops": 518.4562730519214,
+      "fg_attn_sorted_tflops": 508.44879555216124,
+      "fg_attn_sorted_scheduler_tflops": 510.53179391684455,
+      "flashinfer_tflops": 463.78681345192916,
+      "flashinfer_sorted_tflops": 467.5065366037667
+    },
+    {
+      "skew": 0.6,
+      "density": 0.3,
+      "effective_density": 0.29999542236328125,
+      "fg_attn_tflops": 499.2582201687633,
+      "fg_attn_scheduler_tflops": 516.3387134876025,
+      "fg_attn_sorted_tflops": 535.4729066776515,
+      "fg_attn_sorted_scheduler_tflops": 530.89487966627,
+      "flashinfer_tflops": 479.5592971994731,
+      "flashinfer_sorted_tflops": 496.8889898356731
+    },
+    {
+      "skew": 0.6,
+      "density": 0.4,
+      "effective_density": 0.4000091552734375,
+      "fg_attn_tflops": 492.86019692194714,
+      "fg_attn_scheduler_tflops": 536.0308817216436,
+      "fg_attn_sorted_tflops": 537.9256242749941,
+      "fg_attn_sorted_scheduler_tflops": 523.8932447447162,
+      "flashinfer_tflops": 499.7578074384085,
+      "flashinfer_sorted_tflops": 499.31856070891286
+    },
+    {
+      "skew": 0.6,
+      "density": 0.5,
+      "effective_density": 0.5,
+      "fg_attn_tflops": 498.4643690432126,
+      "fg_attn_scheduler_tflops": 537.0232300498008,
+      "fg_attn_sorted_tflops": 527.4542550808593,
+      "fg_attn_sorted_scheduler_tflops": 529.5351242982235,
+      "flashinfer_tflops": 506.21563514762937,
+      "flashinfer_sorted_tflops": 506.77971320656764
+    }
+  ]
+}
