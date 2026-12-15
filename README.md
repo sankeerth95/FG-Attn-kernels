@@ -5,7 +5,7 @@ The end-to-end video generation code lives in [FG-Attn](https://github.com/sanke
 
 | path | contents |
 |---|---|
-| `flash-attention/` | submodule: FlashAttention 3 (`hopper/`) with sliced attention, branch [`fg-attn`](https://github.com/sankeerth95/flashattention_fork/tree/fg-attn) of a fork of [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) |
+| `flash-attention/` | submodule: FlashAttention 3 (`hopper/`) with sliced attention, [a fork](https://github.com/sankeerth95/flashattention_fork) of [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) |
 | `microbenchmarks/` | FG-Attn Python wrappers, correctness tests and the kernel benchmarks |
 | `microbenchmarks/reference/` | outputs behind the paper's microbenchmark figures |
 | `microbenchmarks/reproduced/` | reruns of the latency-bar benchmark from this repo |
@@ -49,7 +49,7 @@ python scripts/compare_bar_json.py microbenchmarks/reference/flashinfer_bar.json
 ```
 
 `microbenchmarks/reproduced/h100_2026-10-02/` holds three such runs on an H100 80GB HBM3,
-with the kernel at flash-attention commit `9d52eaf` (the later commits on `fg-attn` only add opt-in modes).
+with the kernel at flash-attention commit `d93b9f8` (the later commits only add opt-in modes).
 The mean speedups are within 7.7% of the reference (`compare_3runs.txt`).
 FA3 itself ran about 5% slower there than in the reference run (9.78 ms vs 9.33 ms), which shifts the speedups up by a similar amount.
 
