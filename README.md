@@ -62,3 +62,7 @@ python test_sliced_correctness.py
 python test_sliced_gather.py
 python test_sliced_mask.py
 ```
+
+## License
+
+MIT (see `LICENSE`), except the `flash-attention` submodule, which keeps FlashAttention's BSD 3-Clause license.
